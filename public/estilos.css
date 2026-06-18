@@ -1,0 +1,143 @@
+body { 
+    font-family: Arial, sans-serif; 
+    margin: 0;
+    padding: 0px 0px; 
+    background-color: #f4f4f9;
+}
+html, body {
+    height: 100%;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    flex: 1;
+}
+
+footer {
+    flex-shrink: 0;
+}
+
+.tarjeta-menu {
+    transition: transform 0.2s;
+    border: 1px solid #e3e6f0;
+}
+.tarjeta-menu:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+.bg-azul-noche {
+    background-color: #1a2530;
+    color: white;
+}
+
+.contenedor { 
+    max-width: 800px;         
+    margin: 0 auto;           
+    background: white;
+    padding: 5px;          
+    border-radius: 8px; 
+    box-shadow: 0 0 10px rgba(0,0,0,0.1); 
+}
+
+.contenedor h2 + form, 
+.contenedor h2:first-child {
+}
+
+.contenedor form h2,
+.contenedor h2 {
+    background-color: #141047;   
+    color: #ffffff;              
+    text-align: center;          
+    padding: 15px;               
+    border-radius: 6px;          
+    font-weight: 600;
+    width: 100%;                
+    margin: 0 auto 5px auto;   
+}
+
+
+.contenedor div.d-flex + div h2,
+.contenedor h2:not(:first-child),
+.contenedor:has(table) h2 {
+    color: #1a2530;              
+    background: transparent;     
+    text-align: left;            
+    width: auto;
+    margin: 0 0 20px 0;
+    padding: 0;
+}
+
+.error-mensaje { 
+    color: #dc3545; 
+    font-size: 14px; 
+    margin-top: 5px; 
+    display: block; 
+}
+
+.tarjeta-menu {
+    transition: transform 0.2s;
+    border: 1px solid #e3e6f0;
+    overflow: hidden; 
+}
+
+.tarjeta-menu:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.bg-azul-noche {
+    background-color: #09062c;
+    color: white;
+}
+
+.card-img-custom {
+    height: 160px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.navbar{
+    background-color: royalblue;
+}
+
+footer{
+    background-color: #09062c;
+    color: black;
+}
+
+.contenedor {
+    margin: 0 auto;
+    max-width: 1100px;
+}
+
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.contenedor-taller {
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    padding: 30px;
+    margin-top: 40px;
+}
+.titulo-modulo {
+    color: #212529;
+    font-weight: 700;
+    border-bottom: 3px solid #0d6efd;
+    padding-bottom: 10px;
+}
+
+.btn-pers {
+    background-color: #5C80BC !important; 
+    color: white !important;         
+    border: none !important;      
+    transition: background-color 0.3s ease, color 0.3s ease; 
+}
+
+.btn-pers:hover {
+    background-color: #3b5a8a !important; 
+    color: white !important;             
+}
